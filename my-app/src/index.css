@@ -1,0 +1,248 @@
+/* Base Styles */
+:root {
+--primary-bg: #C9A784;       
+--secondary-bg: #F5EFE6;    
+--accent-color: #B78E66;     
+--text-color: #3E2F23;       
+--dark-bg: #8B5E3C;          
+--light-text: #FAF3E0; 
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Verdana, sans-serif;
+  margin: 0;
+  color: var(--text-color);
+  background: var(--primary-bg);
+  line-height: 1.6;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--dark-bg);
+  color: var(--light-text);
+  padding: 1rem 2rem;
+  flex-wrap: wrap;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.nav a {
+  color: var(--light-text);
+  margin: 0.5rem 1rem;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.nav a:hover {
+  color: var(--accent-color);
+}
+
+/* Hero Section */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2rem;
+  padding: 4rem 2rem;
+  background: var(--secondary-bg);
+  flex-wrap: wrap;
+}
+
+.hero-text {
+  flex: 1 1 300px;
+}
+
+.hero-text h2 {
+  font-size: 2.2rem;
+  color: var(--accent-color);
+}
+
+.hero-text p {
+  max-width: 500px;
+  margin-top: 1rem;
+}
+
+.hero-image {
+  flex: 1 1 250px;
+  text-align: center;
+}
+
+.hero img {
+  width: 100%;
+  max-width: 320px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Features */
+.features {
+  padding: 3rem 2rem;
+  text-align: center;
+}
+
+.features h2 {
+  margin-bottom: 2rem;
+  color: var(--accent-color);
+}
+
+.feature-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+}
+
+.feature-card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 1.5rem;
+  border: 1px solid #e0e0e0;
+  transition: transform 0.2s, box-shadow 0.2s;  /* Added  transition affect*/
+}
+
+.feature-card:hover {
+  transform: translateY(-5px); /* Added hover effect */
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+/*  Books Section */
+.books {
+  padding: 3rem 2rem;
+  text-align: center;
+}
+
+.books h2 {
+  margin-bottom: 2rem;
+  color: var(--accent-color);
+}
+
+.book-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 1.5rem;
+}
+
+.book-card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 1rem;
+  transition: transform 0.2s; /* Added transition effect */
+}
+
+.book-card img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.book-card:hover {
+  transform: translateY(-5px); /* Added hover effect */
+}
+
+/* Pricing Section */
+.pricing {
+  padding: 3rem 2rem;
+  background: var(--secondary-bg);
+  text-align: center;
+}
+
+.pricing h2 {
+  margin-bottom: 2rem;
+  color: var(--accent-color);
+}
+
+.pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 2rem;
+}
+
+.price-card {
+  background: #fff;
+  border: 1px solid #ddd;
+  padding: 2rem;
+  border-radius: 10px;
+  transition: transform 0.2s,  box-shadow 0.2s; /* Added shadow effect */
+}
+
+.price-card:hover {
+  transform: translateY(-5px); /* Added hover animation: ; */
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08); 
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  background: var(--dark-bg);
+  color: var(--light-text);
+  padding: 1.5rem;
+}
+
+.footer a {
+  color: #ccc;
+  margin: 0 0.5rem;
+  text-decoration: none;
+}
+
+.footer a:hover {
+  color: var(--accent-color);
+}
+
+/*  Responsive Design */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-text h2 {
+    font-size: 1.8rem;
+  }
+
+  .nav a {
+    margin: 0.5rem;
+  }
+
+  .pricing-grid,
+  .feature-list,
+  .book-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .book-card img {
+    max-width: 250px;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-text h2 {
+    font-size: 1.5rem;
+  }
+
+  .hero img {
+    max-width: 250px;
+  }
+
+  body {
+    font-size: 0.95rem;
+  }
+
+  .price-card {
+    padding: 1.5rem;
+  }
+}
